@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jawher Eddine Ramdhane | Electrical Engineer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <img src="profile.jpg" alt="Profile">
+    <h1>Jawher Eddine Ramdhane</h1>
+    <h2>Electrical Engineer</h2>
+
+    <p>
+        Industrial Electrical Studies • Automation • Embedded Systems • Renewable Energy
+    </p>
+
+    <a href="cv.pdf" class="btn">Download CV</a>
+</header>
+
+<section>
+    <h2>About Me</h2>
+
+    <p>
+        Recently graduated Electrical Engineer from ENIM.
+        Specialized in industrial electrical studies,
+        automation, embedded systems and renewable energy.
+        Looking for opportunities in France, Belgium and Luxembourg.
+    </p>
+</section>
+
+<section>
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+
+        <div>SEE Electrical</div>
+        <div>AutoCAD</div>
+        <div>EPLAN</div>
+        <div>Caneco BT</div>
+        <div>PVsyst</div>
+        <div>MATLAB/Simulink</div>
+        <div>TIA Portal</div>
+        <div>STM32</div>
+        <div>ESP32</div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+
+    <div class="project">
+
+        <img src="images/pfe1.jpg">
+
+        <h3>Industrial Monitoring System</h3>
+
+        <p>
+            Development of a real-time industrial anomaly detection system
+            using YOLOv8, STM32, ESP32 and Computer Vision.
+        </p>
+
+    </div>
+
+    <div class="project">
+
+        <img src="images/solar.jpg">
+
+        <h3>Smart Solar Tracker</h3>
+
+        <p>
+            Design and sizing of a photovoltaic system with solar tracking.
+        </p>
+
+    </div>
+
+    <div class="project">
+
+        <img src="images/medicine.jpg">
+
+        <h3>Connected Medicine Box</h3>
+
+        <p>
+            ESP32 based connected medication monitoring system.
+        </p>
+
+    </div>
+
+    <div class="project">
+
+        <img src="images/automation.jpg">
+
+        <h3>Industrial Automation</h3>
+
+        <p>
+            Siemens S7-1200 programming using TIA Portal.
+        </p>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Experience</h2>
+
+    <div class="exp">
+
+        <h3>INEDIIA - France</h3>
+
+        <p>
+            Industrial monitoring systems and electrical supervision.
+        </p>
+
+    </div>
+
+    <div class="exp">
+
+        <h3>DRÄXLMAIER</h3>
+
+        <p>
+            Embedded systems and sensor integration.
+        </p>
+
+    </div>
+
+    <div class="exp">
+
+        <h3>Maklada</h3>
+
+        <p>
+            Industrial maintenance and Siemens PLC programming.
+        </p>
+
+    </div>
+
+</section>
+
+<section>
+
+<h2>Contact</h2>
+
+<p>Email: jawherramdhane@gmail.com</p>
+
+<p>Phone: +216 XX XXX XXX</p>
+
+<p>
+LinkedIn:
+<a href="https://linkedin.com">View Profile</a>
+</p>
+
+</section>
+
+</body>
+</html>
